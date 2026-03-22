@@ -1,0 +1,514 @@
+python
+java
+c
+c++
+c#
+go
+rust
+javascript
+typescript
+php
+ruby
+swift
+kotlin
+scala
+r
+matlab
+perl
+shell scripting
+bash
+powershell
+sql
+pl sql
+t sql
+html
+css
+sass
+less
+react
+next.js
+vue.js
+angular
+svelte
+redux
+node.js
+express.js
+nestjs
+django
+flask
+fastapi
+spring boot
+asp.net
+.net
+laravel
+symfony
+ruby on rails
+graphql
+rest api
+microservices
+soap
+json
+xml
+yaml
+jwt
+oauth
+openapi
+swagger
+grpc
+websockets
+selenium
+cypress
+playwright
+jest
+mocha
+chai
+pytest
+junit
+unit testing
+integration testing
+api testing
+test automation
+quality assurance
+debugging
+git
+github
+gitlab
+bitbucket
+ci cd
+jenkins
+github actions
+gitlab ci
+azure devops
+docker
+kubernetes
+terraform
+ansible
+puppet
+chef
+linux
+ubuntu
+red hat
+windows server
+nginx
+apache
+rabbitmq
+kafka
+redis
+elasticsearch
+logstash
+kibana
+prometheus
+grafana
+splunk
+datadog
+new relic
+aws
+azure
+gcp
+cloudformation
+serverless
+lambda
+ec2
+s3
+rds
+bigquery
+snowflake
+databricks
+hadoop
+spark
+hive
+airflow
+dbt
+etl
+elt
+data warehousing
+data modeling
+database design
+mysql
+postgresql
+sqlite
+sql server
+oracle
+mongodb
+cassandra
+dynamodb
+firebase
+supabase
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+plotly
+scikit-learn
+tensorflow
+keras
+pytorch
+xgboost
+lightgbm
+machine learning
+deep learning
+computer vision
+natural language processing
+llm
+prompt engineering
+feature engineering
+model deployment
+mlops
+statistics
+probability
+linear algebra
+data analysis
+data cleaning
+data preprocessing
+exploratory data analysis
+data visualization
+business intelligence
+power bi
+tableau
+looker
+google data studio
+excel
+google sheets
+advanced excel
+vba
+macros
+pivot tables
+dashboarding
+reporting
+kpi tracking
+a b testing
+hypothesis testing
+forecasting
+time series
+regression analysis
+classification
+clustering
+segmentation
+recommendation systems
+optimization
+operations research
+financial modeling
+financial analysis
+budgeting
+forecasting models
+variance analysis
+cost accounting
+managerial accounting
+accounting
+bookkeeping
+general ledger
+accounts payable
+accounts receivable
+bank reconciliation
+tax preparation
+tax compliance
+auditing
+internal audit
+risk management
+fraud detection
+financial reporting
+ifrs
+gaap
+sap
+sap fico
+oracle erp
+netsuite
+quickbooks
+xero
+payroll
+treasury management
+fp and a
+investment analysis
+equity research
+portfolio management
+valuation
+mergers and acquisitions
+customer relationship management
+salesforce
+hubspot
+zoho crm
+crm
+lead generation
+sales operations
+pipeline management
+account management
+business development
+negotiation
+b2b sales
+b2c sales
+retail sales
+inside sales
+field sales
+digital marketing
+search engine optimization
+search engine marketing
+google ads
+meta ads
+social media marketing
+content marketing
+email marketing
+marketing automation
+brand management
+market research
+consumer insights
+copywriting
+content strategy
+campaign management
+public relations
+affiliate marketing
+conversion rate optimization
+google analytics
+google tag manager
+web analytics
+product management
+product strategy
+product roadmap
+product analytics
+user research
+wireframing
+prototyping
+figma
+adobe xd
+sketch
+ux design
+ui design
+interaction design
+information architecture
+accessibility
+design systems
+responsive design
+photoshop
+illustrator
+indesign
+after effects
+premiere pro
+motion graphics
+video editing
+graphic design
+branding
+storyboarding
+scrum
+agile
+kanban
+jira
+confluence
+project management
+program management
+portfolio management office
+stakeholder management
+vendor management
+resource planning
+change management
+process improvement
+business analysis
+requirements gathering
+documentation
+technical writing
+solution architecture
+enterprise architecture
+systems analysis
+it support
+help desk
+service desk
+incident management
+problem management
+itil
+active directory
+office 365
+microsoft 365
+sharepoint
+exchange online
+endpoint management
+mdm
+identity and access management
+okta
+azure active directory
+cybersecurity
+network security
+application security
+cloud security
+security operations
+soc
+siem
+vulnerability assessment
+penetration testing
+ethical hacking
+incident response
+digital forensics
+identity management
+zero trust
+encryption
+iam
+firewalls
+intrusion detection
+tcp ip
+dns
+dhcp
+vpn
+lan wan
+routing
+switching
+network monitoring
+ccna
+ccnp
+wireless networking
+vmware
+virtualization
+citrix
+customer support
+technical support
+call center operations
+ticketing systems
+zendesk
+freshdesk
+service recovery
+client onboarding
+training delivery
+curriculum development
+instructional design
+e learning
+classroom management
+lesson planning
+assessment design
+student counseling
+special education
+research methods
+academic writing
+laboratory techniques
+clinical research
+clinical trials
+patient care
+electronic health records
+medical coding
+medical billing
+phlebotomy
+nursing
+public health
+epidemiology
+biostatistics
+medical imaging
+radiology
+pharmacy operations
+quality control
+quality management
+lean manufacturing
+six sigma
+root cause analysis
+process engineering
+mechanical engineering
+electrical engineering
+civil engineering
+structural analysis
+autocad
+solidworks
+catia
+ansys
+plc programming
+industrial automation
+robotics
+cnc machining
+supply chain management
+procurement
+sourcing
+inventory management
+warehouse operations
+logistics
+demand planning
+production planning
+materials management
+transportation management
+import export
+vendor relations
+human resources
+talent acquisition
+recruitment
+employee relations
+performance management
+hr operations
+hris
+workday
+successfactors
+compensation and benefits
+learning and development
+employee engagement
+organizational development
+labor law compliance
+policy development
+onboarding
+offboarding
+performance appraisal
+legal research
+contract drafting
+contract review
+litigation support
+case management
+compliance management
+regulatory affairs
+policy analysis
+governance
+procurement contracts
+grant writing
+fundraising
+community outreach
+program evaluation
+case work
+social work
+event planning
+hotel operations
+front office
+food and beverage
+housekeeping operations
+travel coordination
+reservation systems
+culinary arts
+merchandising
+store operations
+visual merchandising
+loss prevention
+cash handling
+point of sale
+inventory control
+ecommerce
+shopify
+woocommerce
+amazon marketplace
+order management
+fulfillment
+copy editing
+proofreading
+journalism
+creative writing
+technical editing
+translation
+localization
+audio editing
+podcast production
+animation
+3d modeling
+blender
+unity
+unreal engine
+game design
+level design
+qa testing
+bioinformatics
+genomics
+molecular biology
+cell culture
+protein purification
+chromatography
+gis
+arcgis
+qgis
+remote sensing
+geospatial analysis
+real estate analysis
+property management
+lease administration
+mortgage processing
+construction management
+site supervision
+quantity surveying
+estimating
+safety compliance

@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, Arial, sans-serif;
+  --bg1: #071633;
+  --bg2: #081028;
+  --accent: #2563eb;
+  color: #e5e7eb;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+button {
+  background: var(--accent);
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, background .2s ease;
+  box-shadow: 0 6px 18px rgba(37,99,235,0.12);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(37,99,235,0.18);
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+}
+
+select, input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+}
+
+.card {
+  background: #020617;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,.4);
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: linear-gradient(90deg, rgba(2,6,23,0.8), rgba(6,8,23,0.6));
+  background-size: 200% 200%;
+  animation: navShift 8s ease infinite;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  margin-bottom: 20px;
+}
+
+@keyframes navShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.nav-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nav-sub {
+  font-size: 12px;
+  color: #a1a1aa;
+  margin: 0;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.04);
+  color: #cbd5e1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+
+.nav-btn.active {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+/* progress pulse */
+.progress-fg {
+  fill: none; stroke: #10b981; stroke-width: 10; stroke-linecap: round; transition: stroke-dasharray .6s ease; filter: drop-shadow(0 0 6px rgba(16,185,129,0.15));
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% { filter: drop-shadow(0 0 6px rgba(16,185,129,0.08)); }
+  50% { filter: drop-shadow(0 0 14px rgba(16,185,129,0.18)); }
+  100% { filter: drop-shadow(0 0 6px rgba(16,185,129,0.08)); }
+}
+
+.badge:hover { transform: scale(1.03); background: linear-gradient(90deg,#111827,#0b1320); }
+
+/* Home subtitle */
+.subtitle {
+  color: #9ca3af;
+  margin-top: 8px;
+}
+
+/* Result Card */
+.result-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.progress { transform: rotate(-90deg); }
+.progress-bg { fill: none; stroke: #0f172a; stroke-width: 10; }
+.progress-fg { fill: none; stroke: #10b981; stroke-width: 10; stroke-linecap: round; transition: stroke-dasharray .6s ease; }
+
+.result-info { text-align: left; }
+.result-value { font-size: 22px; font-weight: 700; }
+.result-label { color: #94a3b8; font-size: 12px; }
+
+/* Toast */
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #111827;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+
+/* Table */
+.card table { border-collapse: collapse; }
+.card th, .card td { padding: 10px 8px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.03); }
+.card tr:hover { background: rgba(255,255,255,0.01); }
+
+/* Badges */
+.badge { display: inline-block; background: #111827; padding: 6px 8px; border-radius: 999px; color: #e5e7eb; font-size: 12px; margin-right: 6px; }
+
+/* Responsive */
+@media (max-width: 720px) {
+  .container { padding: 20px; }
+  .nav { padding: 14px 20px; }
+  .result-card { gap: 10px; }
+}

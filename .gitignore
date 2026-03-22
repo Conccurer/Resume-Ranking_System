@@ -1,0 +1,48 @@
+# Root .gitignore for Resume-Ranking-System
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+env/
+venv/
+ENV/
+.pytest_cache/
+*.sqlite3
+*.db
+*.db-journal
+
+# FastAPI uploads
+backend/uploads/
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+pm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite build
+dist/
+
+# Logs
+*.log
+
+# npm package lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Optional
+.idea/
