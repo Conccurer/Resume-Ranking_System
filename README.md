@@ -114,7 +114,6 @@ npm run dev
 Run tests with your environment test runner (e.g. `pytest backend/tests`).
 
 ## Notes
-
 - Database is initialised automatically via `db/database.py` when backend starts.
 - Uploaded files stored in `backend/uploads/jds` and `backend/uploads/resumes`.
 - For production, replace skeleton secret values, configure persistent DB and HTTPS.
